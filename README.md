@@ -24,6 +24,7 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <p>
 <img src="https://img.shields.io/badge/C%23-1E3A8A?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/SQL-1E3A8A?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/C%2B%2B-1E3A8A?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
 <img src="https://img.shields.io/badge/JavaScript-1E3A8A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
 </p>
 
@@ -32,16 +33,22 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <p>
 <img src="https://img.shields.io/badge/.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
 <img src="https://img.shields.io/badge/ASP.NET_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
+<img src="https://img.shields.io/badge/ASP.NET_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET MVC" />
 <img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" />
 <img src="https://img.shields.io/badge/Entity_Framework_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
 <img src="https://img.shields.io/badge/LINQ-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="LINQ" />
+<img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" />
 </p>
 
 **Databases**
 
 <p>
 <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/Relational_Design-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Relational database design" />
+<img src="https://img.shields.io/badge/T--SQL-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
+<img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored Procedures" />
+<img src="https://img.shields.io/badge/Relational_Design-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Relational Design" />
+<img src="https://img.shields.io/badge/EF_Core_Migrations-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core Migrations" />
 </p>
 
 **Software engineering**
@@ -51,7 +58,9 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <img src="https://img.shields.io/badge/SOLID-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="SOLID" />
 <img src="https://img.shields.io/badge/Clean_Architecture-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Clean Architecture" />
 <img src="https://img.shields.io/badge/Design_Patterns-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Design Patterns" />
-<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Data Structures and Algorithms" />
+<img src="https://img.shields.io/badge/3--Tier_Architecture-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="3-Tier Architecture" />
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Data Structures & Algorithms" />
+<img src="https://img.shields.io/badge/Problem_Solving-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Problem Solving" />
 </p>
 
 **Tools**
@@ -60,13 +69,17 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Visual_Studio-1F2937?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
+<img src="https://img.shields.io/badge/VS_Code-1F2937?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+<img src="https://img.shields.io/badge/SQL_Server_Management_Studio-1F2937?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Management Studio" />
 <img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
+<img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+<img src="https://img.shields.io/badge/Bootstrap-1F2937?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
 </p>
-
 **Toolchain**
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,git,github,visualstudio,docker,js,html,css&theme=light&perline=9" alt="C#, .NET, Git, GitHub, Visual Studio, Docker, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=cs,cplusplus,dotnet,git,github,visualstudio,docker,js,html,css&theme=light&perline=10" alt="C#, C++, .NET, Git, GitHub, Visual Studio, Docker, JavaScript, HTML, CSS" />
 </p>
 
 ### Featured projects
