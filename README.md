@@ -1,26 +1,23 @@
-<img src="assets/banner.png" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
+<img src="assets/banner.svg" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Seeking%20a%20.NET%20internship%20or%20junior%20developer%20role" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; seeking a .NET internship or junior developer role" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Every%20project%20finished%2C%20documented%20and%20runnable" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; every project finished, documented and runnable" />
 
-### .NET Developer building production-shaped web applications in C#
+#### .NET Developer building production-shaped web applications in C#
+
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
 [![GitHub](https://img.shields.io/badge/GitHub-3B82F6?style=flat-square&labelColor=0B1020&logo=github&logoColor=F3F4F6)](https://github.com/Omarahmed722)
 
----
-
-## Introduction
+### Introduction
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 I am Omar Ahmed Elsaid Abdelaziz, a Computer Science student at Shorouk Academy in Cairo, and I build back-end web applications with C# and ASP.NET Core.
 
 I learn by taking a project to the end: a database schema that holds up, a service layer that is not tangled with the controllers, validation that fails loudly instead of quietly, and a README that lets someone else run what I built. My work so far is three finished applications rather than a long list of started ones.
 
-What I am looking for is a .NET internship or a junior developer role, in Cairo or remote, on a team that reviews code and expects tests.
-
----
-
-## Technical skills
+### Technical skills
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 **Languages**
 
@@ -72,77 +69,59 @@ What I am looking for is a .NET internship or a junior developer role, in Cairo 
 <img src="https://skillicons.dev/icons?i=cs,dotnet,git,github,visualstudio,docker,js,html,css&theme=light&perline=9" alt="C#, .NET, Git, GitHub, Visual Studio, Docker, JavaScript, HTML, CSS" />
 </p>
 
----
+### Featured projects
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-## Featured projects
+#### Employee Management
 
-### Employee Management
+<table>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.</p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC">View repository</a></p></td></tr>
+</table>
 
-Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.
+#### Student Records
 
-<p>
-<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
-<img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
-<img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" />
-</p>
+<table>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.</p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" /> <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" /></p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></p></td></tr>
+</table>
 
-[View repository](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
+#### Portfolio
 
-### Student Records
+<table>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Personal page in plain HTML and CSS, no framework.</p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" /></p></td></tr>
+<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/personal-website-html-css">View repository</a></p></td></tr>
+</table>
 
-WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.
-
-<p>
-<img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" />
-<img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" />
-<img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" />
-</p>
-
-[View repository](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
-
-### Portfolio
-
-Personal page in plain HTML and CSS, no framework.
-
-<p>
-<img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-</p>
-
-[View repository](https://github.com/Omarahmed722/personal-website-html-css)
-
----
-
-## Engineering philosophy
+### Engineering philosophy
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 - **Keep the layers apart.** Presentation, business and data each have one job, so a change to the UI does not reach the database.
 - **Validate where the input arrives.** Custom validation attributes on the model, so a bad request is rejected before it touches the data layer.
 - **Keep configuration out of source.** Connection strings belong in `appsettings.json` and `App.config`, never hard-coded in a class.
 - **Leave a project runnable.** Every repository has the steps to run it, the schema it expects, and a licence that says what others may do with it.
 
----
-
-## GitHub activity
+### GitHub activity
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 5 public repositories, most recently updated December 2026. Every project here is finished and documented rather than left at a first commit.
 
 [All repositories](https://github.com/Omarahmed722?tab=repositories)
 
----
-
-## Education and training
+### Education and training
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 **BSc Computer Science** — Shorouk Academy, Cairo, Egypt. In progress.
 
 **Practising:** data structures and algorithms in C++ on LeetCode and Codeforces.
 
----
+### Contact
+<img src="assets/rule-cyan.png" width="48" height="3" alt="" />
 
-## Contact
-
-I am open to a .NET internship or a junior developer role, in Cairo or remote.
+The quickest way to reach me is email or LinkedIn.
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
