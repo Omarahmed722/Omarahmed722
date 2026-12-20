@@ -1,15 +1,15 @@
 <table>
   <tr>
-    <td width="230" valign="top">
-      <img src="https://github.com/Omarahmed722.png" width="200" alt="Omar Ahmed" />
+    <td width="210" valign="middle">
+      <img src="assets/avatar.png" width="170" alt="Omar Ahmed" />
     </td>
-    <td valign="top">
+    <td valign="middle">
 
-### 👋 Hey! I'm Omar Ahmed
+### Omar Ahmed
 
-I'm a Computer Science student at Shorouk Academy, Egypt, focused on back-end development with **C# and ASP.NET Core**.
+**.NET / C# back-end developer** · Computer Science student at Shorouk Academy
 
-I build web applications with ASP.NET Core MVC, Entity Framework Core and SQL Server, and I'm looking for a **.NET / C# internship** where I can work on real production code.
+Building ASP.NET Core web applications with C#, EF Core and SQL Server.
 
 [![Email](https://img.shields.io/badge/omarahmedeng77@gmail.com-2D333B?style=flat-square&logo=gmail&logoColor=white)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarah12)
@@ -19,51 +19,53 @@ I build web applications with ASP.NET Core MVC, Entity Framework Core and SQL Se
   </tr>
 </table>
 
----
+> **Right now:** finishing my Computer Science degree at Shorouk Academy while building ASP.NET Core projects, and looking for a .NET / C# internship.
 
-### 🛠️ Things I Code With
+## Skills
 
-<p>
-  <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/.NET_8-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
-  <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
-  <img src="https://img.shields.io/badge/EF_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="LINQ" />
-  <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" />
-  <img src="https://img.shields.io/badge/WinForms-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-  <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-</p>
+**Backend**
 
----
+`ASP.NET Core MVC` `Entity Framework Core` `LINQ` `ADO.NET` `OOP` `3-tier architecture`
 
-### 🎯 Core Skills
+**Database**
 
-`ASP.NET Core MVC` · `EF Core` · `LINQ` · `ADO.NET` · `SQL Server & T-SQL` · `3-tier architecture` · `OOP` · `Data Structures & Algorithms` · `Git`
+`SQL Server` `T-SQL` `EF Core migrations`
 
----
+**Tools and front end**
 
-### 🧰 Technologies & Tools
+`Git` `GitHub` `Visual Studio` `VS Code` `HTML` `CSS` `Bootstrap` `WinForms`
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Visual_Studio-5C2D91?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-</p>
+## Selected work
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Employee Management</h3>
+      <p>Employee records with full CRUD, custom validation attributes and image upload, split into presentation, business and data layers.</p>
+      <p><code>ASP.NET Core MVC</code> <code>EF Core</code> <code>SQL Server</code> <code>3-tier</code></p>
+      <p><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC"><b>Repository</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Student Records</h3>
+      <p>WinForms desktop app for student, teacher and subject records, calling stored procedures over ADO.NET.</p>
+      <p><code>WinForms</code> <code>ADO.NET</code> <code>SQL Server</code></p>
+      <p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project"><b>Repository</b></a></p>
+    </td>
+  </tr>
+</table>
 
-### 📁 Featured Projects
+Also on GitHub: [Portfolio](https://github.com/Omarahmed722/personal-website-html-css), a personal page in plain HTML and CSS with no framework.
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| **[Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)** | Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers | ASP.NET Core MVC · EF Core · SQL Server · 3-tier |
-| **[Student Records (WinForms)](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)** | Desktop app for student, teacher and subject records, calling stored procedures over ADO.NET | WinForms · ADO.NET · SQL Server |
-| **[Portfolio](https://github.com/Omarahmed722/personal-website-html-css)** | Personal page in plain HTML and CSS, no framework | HTML · CSS |
+<details>
+<summary><b>Problem solving and activity</b></summary>
+
+<br/>
+
+I practise data structures and algorithms on LeetCode and Codeforces. That is where most of my C++ comes from.
+
+<img src="https://streak-stats.demolab.com?user=Omarahmed722&theme=github-dark&hide_border=true" alt="Commit streak" />
+
+</details>
 
 ---
 
