@@ -75,25 +75,25 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 #### Employee Management
 
 <table>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.</p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC">View repository</a></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.</p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC">View repository</a></p></td></tr>
 </table>
 
 #### Student Records
 
 <table>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.</p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" /> <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" /></p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.</p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" /> <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" /></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></p></td></tr>
 </table>
 
 #### Portfolio
 
 <table>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Personal page in plain HTML and CSS, no framework.</p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" /></p></td></tr>
-<tr><td><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/personal-website-html-css">View repository</a></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Personal page in plain HTML and CSS, no framework.</p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" /></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/personal-website-html-css">View repository</a></p></td></tr>
 </table>
 
 ### Engineering philosophy
