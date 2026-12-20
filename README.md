@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=C%23%20%C2%B7%20.NET%20%C2%B7%20ASP.NET%20Core%20%C2%B7%20EF%20Core;SQL%20Server%20%C2%B7%20T-SQL%20%C2%B7%20Relational%20Design;REST%20APIs%20%C2%B7%20OOP%20%C2%B7%20SOLID%20%C2%B7%203-Tier%20Architecture;Data%20Structures%20%26%20Algorithms%20%C2%B7%20Problem%20Solving;Clean%2C%20Maintainable%2C%20Tested%20Code" alt="C#, .NET, ASP.NET Core, EF Core, SQL Server, T-SQL, REST APIs, OOP, SOLID, 3-tier architecture, data structures and algorithms, clean and tested code" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1600&color=3B82F6&vCenter=true&width=800&height=42&lines=I%20build%20ASP.NET%20Core%20applications%20in%20clean%2C%20separated%20layers.;I%20design%20SQL%20Server%20schemas%20that%20hold%20up%20under%20real%20use.;I%20validate%20input%20where%20it%20arrives%2C%20not%20scattered%20through%20the%20UI.;I%20finish%20what%20I%20start%3A%20three%20shipped%20projects%2C%20documented%20and%20runnable." alt="I build ASP.NET Core applications in clean, separated layers; I design SQL Server schemas that hold up under real use; I validate input where it arrives; I finish what I start" />
 
 #### .NET Developer building production-shaped web applications in C#
 
