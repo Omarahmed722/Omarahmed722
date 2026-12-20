@@ -1,8 +1,8 @@
-<img src="assets/banner.png" width="100%" alt="Omar Ahmed, .NET Backend Developer, Cairo, Egypt" />
+<img src="assets/banner.png" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Seeking%20a%20.NET%20back-end%20internship" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; seeking a .NET back-end internship" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Seeking%20a%20.NET%20internship%20or%20junior%20developer%20role" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; seeking a .NET internship or junior developer role" />
 
-### .NET Backend Developer building production-shaped web applications in C#
+### .NET Developer building production-shaped web applications in C#
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
@@ -16,7 +16,7 @@ I am Omar Ahmed Elsaid Abdelaziz, a Computer Science student at Shorouk Academy 
 
 I learn by taking a project to the end: a database schema that holds up, a service layer that is not tangled with the controllers, validation that fails loudly instead of quietly, and a README that lets someone else run what I built. My work so far is three finished applications rather than a long list of started ones.
 
-What I am looking for is a .NET backend internship in Cairo or remote, on a team that reviews code and expects tests.
+What I am looking for is a .NET internship or a junior developer role, in Cairo or remote, on a team that reviews code and expects tests.
 
 ---
 
@@ -142,7 +142,7 @@ Personal page in plain HTML and CSS, no framework.
 
 ## Contact
 
-I am open to .NET backend internships in Cairo or remote.
+I am open to a .NET internship or a junior developer role, in Cairo or remote.
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
