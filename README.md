@@ -51,11 +51,6 @@ I'm looking for a **.NET / C# internship** where I can work on real production c
 ## GitHub activity
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Omarahmed722&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Omarahmed722&layout=compact&theme=github_dark&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
-
-<p>
   <img src="https://streak-stats.demolab.com?user=Omarahmed722&theme=github-dark&hide_border=true" alt="Commit streak" />
 </p>
 
