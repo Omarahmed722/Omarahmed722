@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3D4F,100:2C9E9E&height=190&section=header&text=Omar%20Ahmed&fontSize=58&fontColor=FFFFFF&fontAlignY=36&desc=.NET%20%2F%20C%23%20back-end%20developer&descAlignY=56&descSize=18" alt="Omar Ahmed" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=2C9E9E&center=true&vCenter=true&width=560&lines=.NET+%2F+C%23+back-end+developer;ASP.NET+Core+MVC+%2B+EF+Core+%2B+SQL+Server;Computer+Science+student+at+Shorouk+Academy" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=900&color=2C9E9E&center=true&vCenter=true&width=560&lines=ASP.NET+Core+MVC+%2B+EF+Core+%2B+SQL+Server;Computer+Science+student+at+Shorouk+Academy;Open+to+.NET+%2F+C%23+internships" alt="Typing SVG" />
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omarahmedeng77@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarah12)
