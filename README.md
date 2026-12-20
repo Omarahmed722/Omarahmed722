@@ -102,14 +102,6 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></p></td></tr>
 </table>
 
-#### Portfolio
-
-<table>
-<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Personal page in plain HTML and CSS, no framework.</p></td></tr>
-<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" /> <img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" /></p></td></tr>
-<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/personal-website-html-css">View repository</a></p></td></tr>
-</table>
-
 ### Engineering philosophy
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
