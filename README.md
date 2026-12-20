@@ -14,11 +14,9 @@
 
 ## About
 
-I'm a Computer Science student at Shorouk Academy, building back-end web applications with **C# and ASP.NET Core**.
+Computer Science student at Shorouk Academy, building back-end web applications with **C# and ASP.NET Core**.
 
-Most of what I know comes from finishing things end to end: an employee management app on ASP.NET Core MVC with EF Core and SQL Server, and a WinForms records tool talking to SQL Server through ADO.NET.
-
-I'm looking for a **.NET / C# internship** where I can work on real production code.
+I learn by finishing things end to end: an employee management app on ASP.NET Core MVC with EF Core and SQL Server, and a WinForms records tool talking to SQL Server through ADO.NET. I'm looking for a **.NET / C# internship** where I can work on real production code.
 
 ---
 
@@ -31,9 +29,10 @@ I'm looking for a **.NET / C# internship** where I can work on real production c
 <p>
   <img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&labelColor=2D333B&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
   <img src="https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square&labelColor=2D333B&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&labelColor=2D333B&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/LINQ-512BD4?style=flat-square&labelColor=2D333B&logo=dotnet&logoColor=white" alt="LINQ" />
   <img src="https://img.shields.io/badge/ADO.NET-512BD4?style=flat-square&labelColor=2D333B&logo=dotnet&logoColor=white" alt="ADO.NET" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&labelColor=2D333B&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&labelColor=2D333B&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
 </p>
 
 ---
@@ -42,8 +41,8 @@ I'm looking for a **.NET / C# internship** where I can work on real production c
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| **[Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)** | Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard | ASP.NET Core MVC · EF Core · SQL Server |
-| **[Student Records (WinForms)](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)** | Desktop app for student, teacher and subject records, using stored procedures over ADO.NET | WinForms · ADO.NET · SQL Server |
+| **[Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)** | Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers | ASP.NET Core MVC · EF Core · SQL Server · 3-tier |
+| **[Student Records (WinForms)](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)** | Desktop app for student, teacher and subject records, calling stored procedures over ADO.NET | WinForms · ADO.NET · SQL Server |
 | **[Portfolio](https://github.com/Omarahmed722/personal-website-html-css)** | Personal page in plain HTML and CSS, no framework | HTML · CSS |
 
 ---
