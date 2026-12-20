@@ -12,13 +12,20 @@
 
 ## 🚀 About me
 
-<img src="assets/avatar.png" width="110" align="left" alt="Omar Ahmed" />
+<table>
+  <tr>
+    <td width="150" valign="top">
+      <img src="assets/avatar.png" width="125" alt="Omar Ahmed" />
+    </td>
+    <td valign="top">
 
 Computer Science student at Shorouk Academy, building back-end web applications with **C# and ASP.NET Core**.
 
 I learn by finishing things end to end: an employee management app on ASP.NET Core MVC with EF Core and SQL Server, and a WinForms records tool talking to SQL Server through ADO.NET. Right now I am looking for a **.NET / C# internship** where I can work on real production code.
 
-<br clear="left" />
+</td>
+  </tr>
+</table>
 
 ---
 
