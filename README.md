@@ -20,37 +20,39 @@ What I am looking for is a .NET backend internship in Cairo or remote, on a team
 
 ## Technical skills
 
-**Backend**
+**Languages**
 
 <img src="https://img.shields.io/badge/C%23-1E3A8A?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/.NET_8-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
-<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
+<img src="https://img.shields.io/badge/SQL-1E3A8A?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL" />
+<img src="https://img.shields.io/badge/JavaScript-1E3A8A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+
+**Backend**
+
+<img src="https://img.shields.io/badge/.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
+<img src="https://img.shields.io/badge/ASP.NET_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
+<img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" />
 <img src="https://img.shields.io/badge/Entity_Framework_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
 <img src="https://img.shields.io/badge/LINQ-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="LINQ" />
-<img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" />
-<img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" />
 
-**Database**
+**Databases**
 
 <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
-<img src="https://img.shields.io/badge/T--SQL-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
-<img src="https://img.shields.io/badge/EF_Core_Migrations-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core migrations" />
-<img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" />
+<img src="https://img.shields.io/badge/Relational_Design-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Relational database design" />
 
-**Front end**
+**Software engineering**
 
-<img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
-<img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-<img src="https://img.shields.io/badge/Bootstrap-1F2937?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+<img src="https://img.shields.io/badge/OOP-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="OOP" />
+<img src="https://img.shields.io/badge/SOLID-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="SOLID" />
+<img src="https://img.shields.io/badge/Clean_Architecture-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Clean Architecture" />
+<img src="https://img.shields.io/badge/Design_Patterns-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Design Patterns" />
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Data Structures and Algorithms" />
 
 **Tools**
 
 <img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Visual_Studio-1F2937?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
-<img src="https://img.shields.io/badge/VS_Code-1F2937?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-
-> **Learning now:** Docker, REST API design with ASP.NET Core, SOLID principles and design patterns. I list these here because I am studying them, not because I have shipped them.
+<img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 
 ---
 
@@ -109,8 +111,6 @@ Personal page in plain HTML and CSS, no framework.
 ## Education and professional development
 
 **BSc Computer Science** — Shorouk Academy, Cairo, Egypt. In progress.
-
-**Currently studying:** Docker fundamentals, REST API design with ASP.NET Core, SOLID principles and common design patterns.
 
 **Practising:** data structures and algorithms in C++ on LeetCode and Codeforces.
 
