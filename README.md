@@ -22,37 +22,47 @@ What I am looking for is a .NET backend internship in Cairo or remote, on a team
 
 **Languages**
 
+<p>
 <img src="https://img.shields.io/badge/C%23-1E3A8A?style=flat-square&logo=csharp&logoColor=white" alt="C#" />
 <img src="https://img.shields.io/badge/SQL-1E3A8A?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL" />
 <img src="https://img.shields.io/badge/JavaScript-1E3A8A?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+</p>
 
 **Backend**
 
+<p>
 <img src="https://img.shields.io/badge/.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt=".NET" />
 <img src="https://img.shields.io/badge/ASP.NET_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" />
 <img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" />
 <img src="https://img.shields.io/badge/Entity_Framework_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
 <img src="https://img.shields.io/badge/LINQ-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="LINQ" />
+</p>
 
 **Databases**
 
+<p>
 <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 <img src="https://img.shields.io/badge/Relational_Design-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Relational database design" />
+</p>
 
 **Software engineering**
 
+<p>
 <img src="https://img.shields.io/badge/OOP-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="OOP" />
 <img src="https://img.shields.io/badge/SOLID-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="SOLID" />
 <img src="https://img.shields.io/badge/Clean_Architecture-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Clean Architecture" />
 <img src="https://img.shields.io/badge/Design_Patterns-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Design Patterns" />
 <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1F2937?style=flat-square&logo=dotnet&logoColor=white" alt="Data Structures and Algorithms" />
+</p>
 
 **Tools**
 
+<p>
 <img src="https://img.shields.io/badge/Git-1F2937?style=flat-square&logo=git&logoColor=white" alt="Git" />
 <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Visual_Studio-1F2937?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
 <img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
 ---
 
@@ -62,10 +72,12 @@ What I am looking for is a .NET backend internship in Cairo or remote, on a team
 
 Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.
 
+<p>
 <img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" />
 <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" />
 <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" />
+</p>
 
 [View repository](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
 
@@ -73,10 +85,12 @@ Employee records with full CRUD, custom validation attributes, image upload and 
 
 WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.
 
+<p>
 <img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" />
 <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" />
 <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
 <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" />
+</p>
 
 [View repository](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
 
@@ -84,8 +98,10 @@ WinForms desktop application for student, teacher and subject records, calling s
 
 Personal page in plain HTML and CSS, no framework.
 
+<p>
 <img src="https://img.shields.io/badge/HTML-1F2937?style=flat-square&logo=html5&logoColor=white" alt="HTML" />
 <img src="https://img.shields.io/badge/CSS-1F2937?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
+</p>
 
 [View repository](https://github.com/Omarahmed722/personal-website-html-css)
 
