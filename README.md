@@ -63,8 +63,6 @@ Also on GitHub: [Portfolio](https://github.com/Omarahmed722/personal-website-htm
 
 I practise data structures and algorithms on LeetCode and Codeforces. That is where most of my C++ comes from.
 
-<img src="https://streak-stats.demolab.com?user=Omarahmed722&theme=github-dark&hide_border=true" alt="Commit streak" />
-
 </details>
 
 ---
