@@ -1,5 +1,7 @@
 <img src="assets/banner.png" width="100%" alt="Omar Ahmed, .NET Backend Developer, Cairo, Egypt" />
 
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Seeking%20a%20.NET%20back-end%20internship" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; seeking a .NET back-end internship" />
+
 ### .NET Backend Developer building production-shaped web applications in C#
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
@@ -8,7 +10,7 @@
 
 ---
 
-## Professional introduction
+## Introduction
 
 I am Omar Ahmed Elsaid Abdelaziz, a Computer Science student at Shorouk Academy in Cairo, and I build back-end web applications with C# and ASP.NET Core.
 
@@ -62,6 +64,12 @@ What I am looking for is a .NET backend internship in Cairo or remote, on a team
 <img src="https://img.shields.io/badge/GitHub-1F2937?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Visual_Studio-1F2937?style=flat-square&logo=visualstudio&logoColor=white" alt="Visual Studio" />
 <img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+**Toolchain**
+
+<p>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,git,github,visualstudio,docker,js,html,css&theme=light&perline=9" alt="C#, .NET, Git, GitHub, Visual Studio, Docker, JavaScript, HTML, CSS" />
 </p>
 
 ---
@@ -124,7 +132,7 @@ Personal page in plain HTML and CSS, no framework.
 
 ---
 
-## Education and professional development
+## Education and training
 
 **BSc Computer Science** — Shorouk Academy, Cairo, Egypt. In progress.
 
