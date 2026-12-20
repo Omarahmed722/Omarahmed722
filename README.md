@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=ASP.NET%20Core%20%2B%20EF%20Core%20%2B%20SQL%20Server;Clean%20layers%2C%20real%20validation%2C%20runnable%20projects;Every%20project%20finished%2C%20documented%20and%20runnable" alt="ASP.NET Core, EF Core and SQL Server; clean layers and real validation; every project finished, documented and runnable" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1400&color=3B82F6&vCenter=true&width=700&height=45&lines=C%23%20%C2%B7%20.NET%20%C2%B7%20ASP.NET%20Core%20%C2%B7%20EF%20Core;SQL%20Server%20%C2%B7%20T-SQL%20%C2%B7%20Relational%20Design;REST%20APIs%20%C2%B7%20OOP%20%C2%B7%20SOLID%20%C2%B7%203-Tier%20Architecture;Data%20Structures%20%26%20Algorithms%20%C2%B7%20Problem%20Solving;Clean%2C%20Maintainable%2C%20Tested%20Code" alt="C#, .NET, ASP.NET Core, EF Core, SQL Server, T-SQL, REST APIs, OOP, SOLID, 3-tier architecture, data structures and algorithms, clean and tested code" />
 
 #### .NET Developer building production-shaped web applications in C#
 
