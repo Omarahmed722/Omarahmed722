@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="230" valign="top">
-      <img src="https://github.com/Omarahmed722.png" width="200" alt="Omar Ahmed" style="border-radius:50%" />
+      <img src="https://github.com/Omarahmed722.png" width="200" alt="Omar Ahmed" />
     </td>
     <td valign="top">
 
@@ -35,7 +35,6 @@ I build web applications with ASP.NET Core MVC, Entity Framework Core and SQL Se
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
   <img src="https://img.shields.io/badge/T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="T-SQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
 ---
