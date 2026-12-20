@@ -80,7 +80,7 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 **Toolchain**
 
 <p>
-<img src="https://skillicons.dev/icons?i=cs,cplusplus,dotnet,git,github,visualstudio,docker,js,html,css&theme=light&perline=10" alt="C#, C++, .NET, Git, GitHub, Visual Studio, Docker, JavaScript, HTML, CSS" />
+<img src="https://skillicons.dev/icons?i=cs,cpp,dotnet,git,github,visualstudio,vscode,docker,js,html,css&theme=light&perline=11" alt="C#, C++, .NET, Git, GitHub, Visual Studio, VS Code, Docker, JavaScript, HTML, CSS" />
 </p>
 
 ### Featured projects
