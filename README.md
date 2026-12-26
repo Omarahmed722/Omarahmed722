@@ -6,7 +6,7 @@
 
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarsoftwareengineer)
 [![GitHub](https://img.shields.io/badge/GitHub-3B82F6?style=flat-square&labelColor=0B1020&logo=github&logoColor=F3F4F6)](https://github.com/Omarahmed722)
 
 ### Introduction
@@ -130,5 +130,5 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 The quickest way to reach me is email or LinkedIn.
 
 [![Email](https://img.shields.io/badge/omarahmedeng77%40gmail.com-3B82F6?style=flat-square&labelColor=0B1020&logo=gmail&logoColor=F3F4F6)](mailto:omarahmedeng77@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarah12)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&labelColor=0B1020&logo=linkedin&logoColor=F3F4F6)](https://www.linkedin.com/in/omarsoftwareengineer)
 [![GitHub](https://img.shields.io/badge/GitHub-3B82F6?style=flat-square&labelColor=0B1020&logo=github&logoColor=F3F4F6)](https://github.com/Omarahmed722)
