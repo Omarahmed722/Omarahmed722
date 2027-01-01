@@ -1,23 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 244" width="880" height="244" role="img" aria-label="GitHub in numbers">
-<title>GitHub in numbers</title><desc>7 public repositories, 146 commits, 117 contributions in the last 12 months</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 253.8" width="792" height="253.8" role="img" aria-label="GitHub in numbers">
+<title>GitHub in numbers</title><desc>7 public repositories, 150 commits, 121 contributions in the last 12 months</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#111827"/></linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
   <radialGradient id="glow" cx="0.1" cy="0" r="0.95"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.20"/><stop offset="0.65" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <clipPath id="barclip"><rect x="36" y="0" width="808" height="0" rx="0.0"/></clipPath>
 </defs>
-<rect x="0" y="0" width="880" height="244" rx="18" fill="url(#bg)"/>
-<rect x="0" y="0" width="880" height="244" rx="18" fill="url(#glow)"/>
-<rect x="0.5" y="0.5" width="879" height="243" rx="17.5" fill="none" stroke="#1E3A8A" stroke-opacity="0.55"/>
-<text x="36" y="60" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#6B7280" text-anchor="start" letter-spacing="2.6">AT A GLANCE</text>
-<rect x="36" y="98" width="36" height="4" rx="2" fill="#3B82F6"/>
-<text x="36" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#F3F4F6" text-anchor="start">7</text>
-<text x="36" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="start">Public repositories</text>
-<rect x="320" y="98" width="36" height="4" rx="2" fill="#22D3EE"/>
-<text x="320" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#F3F4F6" text-anchor="start">146</text>
-<text x="320" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="start">Commits</text>
-<rect x="600" y="98" width="36" height="4" rx="2" fill="#93C5FD"/>
-<text x="600" y="176" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#F3F4F6" text-anchor="start">117</text>
-<text x="600" y="214" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="start">Contributions, last year</text>
-<line x1="296" y1="102" x2="296" y2="206" stroke="#1E3A8A" stroke-opacity="0.7" stroke-width="1"/>
-<line x1="576" y1="102" x2="576" y2="206" stroke="#1E3A8A" stroke-opacity="0.7" stroke-width="1"/>
+<g transform="scale(0.9)">
+<rect x="0" y="0" width="880" height="282" rx="18" fill="url(#bg)"/>
+<rect x="0" y="0" width="880" height="282" rx="18" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="879" height="281" rx="17.5" fill="none" stroke="#1E3A8A" stroke-opacity="0.55"/>
+<text x="36" y="58" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B7280" text-anchor="start" letter-spacing="2.6">AT A GLANCE</text>
+<rect x="36" y="96" width="36" height="4" rx="2" fill="#3B82F6"/>
+<text x="36" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#F3F4F6" text-anchor="start">7</text>
+<text x="36" y="218" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#9CA3AF" text-anchor="start">Public repositories</text>
+<rect x="36" y="96" width="36" height="4" rx="2" fill="#22D3EE"/>
+<text x="320" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#F3F4F6" text-anchor="start">150</text>
+<text x="320" y="218" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#9CA3AF" text-anchor="start">Commits</text>
+<rect x="36" y="96" width="36" height="4" rx="2" fill="#93C5FD"/>
+<text x="604" y="180" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#F3F4F6" text-anchor="start">121</text>
+<text x="604" y="218" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="400" fill="#9CA3AF" text-anchor="start">Contributions</text>
+<text x="604" y="244" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="start">last 12 months</text>
+<line x1="296" y1="100" x2="296" y2="238" stroke="#1E3A8A" stroke-opacity="0.7" stroke-width="1"/>
+<line x1="580" y1="100" x2="580" y2="238" stroke="#1E3A8A" stroke-opacity="0.7" stroke-width="1"/>
+</g>
 </svg>
