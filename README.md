@@ -120,11 +120,10 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### GitHub stats
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-<img src="assets/stats-overview.svg" width="100%" alt="Public repositories, commits and contributions in the last 12 months" />
-
-<img src="assets/stats-languages.svg" width="100%" alt="Language mix across my public repositories: C# 41%, HTML 19%, CSS 18%, C++ 17%, JavaScript 3%, SCSS 1%" />
-
-<img src="assets/stats-activity.svg" width="100%" alt="Contributions by month over the last 12 months" />
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/stats-stack.svg" />
+  <img src="assets/stats-wide.svg" width="100%" alt="GitHub statistics: public repositories, commits, contributions in the last 12 months, language mix, and contributions by month" />
+</picture>
 
 *Numbers read from GitHub on 1 January 2027. Languages are GitHub byte counts with each repository counted once.*
 
