@@ -1,6 +1,6 @@
 <img src="assets/banner.svg" width="100%" alt="Omar Ahmed, .NET Developer, Cairo, Egypt" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1600&color=3B82F6&vCenter=true&width=800&height=42&lines=I%20build%20ASP.NET%20Core%20applications%20in%20clean%2C%20separated%20layers.;I%20design%20SQL%20Server%20schemas%20that%20hold%20up%20under%20real%20use.;I%20validate%20input%20where%20it%20arrives%2C%20not%20scattered%20through%20the%20UI.;I%20finish%20what%20I%20start%3A%20three%20shipped%20projects%2C%20documented%20and%20runnable." alt="I build ASP.NET Core applications in clean, separated layers; I design SQL Server schemas that hold up under real use; I validate input where it arrives; I finish what I start" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1600&color=3B82F6&vCenter=true&width=800&height=42&lines=I%20build%20ASP.NET%20Core%20applications%20in%20clean%2C%20separated%20layers.;I%20design%20SQL%20Server%20schemas%20that%20hold%20up%20under%20real%20use.;I%20validate%20input%20where%20it%20arrives%2C%20not%20scattered%20through%20the%20UI.;I%20finish%20what%20I%20start%3A%20four%20shipped%20projects%2C%20documented%20and%20runnable." alt="I build ASP.NET Core applications in clean, separated layers; I design SQL Server schemas that hold up under real use; I validate input where it arrives; I finish what I start" />
 
 #### .NET Developer building production-shaped web applications in C#
 
@@ -14,7 +14,7 @@
 
 I am Omar Ahmed Elsaid Abdelaziz, a Computer Science student at Shorouk Academy in Cairo, and I build back-end web applications with C# and ASP.NET Core.
 
-I learn by taking a project to the end: a database schema that holds up, a service layer that is not tangled with the controllers, validation that fails loudly instead of quietly, and a README that lets someone else run what I built. My work so far is three finished applications rather than a long list of started ones.
+I learn by taking a project to the end: a database schema that holds up, a service layer that is not tangled with the controllers, validation that fails loudly instead of quietly, and a README that lets someone else run what I built. My work so far is four finished applications rather than a long list of started ones.
 
 ### Technical skills
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
@@ -86,6 +86,14 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### Featured projects
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
+#### LapShop E-Commerce
+
+<table>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>What it does</strong></p></td><td><p>Electronics storefront with a product catalogue, product pages with full hardware specs, a cookie-based cart and customer accounts, plus a role-protected admin area for items and categories and a JSON API documented with Swagger.</p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Stack</strong></p></td><td><p><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></p></td></tr>
+<tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/LapShop.ECommerce">View repository</a></p></td></tr>
+</table>
+
 #### Employee Management
 
 <table>
@@ -113,7 +121,7 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### GitHub activity
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-5 public repositories, most recently updated December 2026. Every project here is finished and documented rather than left at a first commit.
+7 public repositories, most recently updated January 2027. Every project here is finished and documented rather than left at a first commit.
 
 [All repositories](https://github.com/Omarahmed722?tab=repositories)
 
