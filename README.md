@@ -86,33 +86,26 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### Featured projects
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-### [LapShop E-Commerce](https://github.com/Omarahmed722/LapShop.ECommerce)
+<table>
+<tr><td><strong><a href="https://github.com/Omarahmed722/LapShop.ECommerce">LapShop E-Commerce</a></strong></td></tr>
+<tr><td>Electronics storefront with a product catalogue, product pages with full hardware specs, a cookie-based cart and customer accounts, plus a role-protected admin area for items and categories and a JSON API documented with Swagger.</td></tr>
+<tr><td><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></td></tr>
+<tr><td><a href="https://github.com/Omarahmed722/LapShop.ECommerce">View repository</a></td></tr>
+</table>
 
-Electronics storefront with a product catalogue, product pages with full hardware specs, a cookie-based cart and customer accounts, plus a role-protected admin area for items and categories and a JSON API documented with Swagger.
+<table>
+<tr><td><strong><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC">Employee Management</a></strong></td></tr>
+<tr><td>Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.</td></tr>
+<tr><td><img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" /></td></tr>
+<tr><td><a href="https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC">View repository</a></td></tr>
+</table>
 
-<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Web_API-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="Web API" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" />
-
-[View repository](https://github.com/Omarahmed722/LapShop.ECommerce)
-
----
-
-### [Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
-
-Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.
-
-<img src="https://img.shields.io/badge/ASP.NET_Core_MVC-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core MVC" /> <img src="https://img.shields.io/badge/EF_Core-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="EF Core" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/3--tier-155E75?style=flat-square&logo=dotnet&logoColor=white" alt="3-tier architecture" />
-
-[View repository](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
-
----
-
-### [Student Records](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
-
-WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.
-
-<img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" /> <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" />
-
-[View repository](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
+<table>
+<tr><td><strong><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">Student Records</a></strong></td></tr>
+<tr><td>WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.</td></tr>
+<tr><td><img src="https://img.shields.io/badge/WinForms-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="WinForms" /> <img src="https://img.shields.io/badge/ADO.NET-1E3A8A?style=flat-square&logo=dotnet&logoColor=white" alt="ADO.NET" /> <img src="https://img.shields.io/badge/SQL_Server-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" /> <img src="https://img.shields.io/badge/Stored_Procedures-155E75?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="Stored procedures" /></td></tr>
+<tr><td><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></td></tr>
+</table>
 
 ### Engineering philosophy
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
@@ -128,6 +121,15 @@ WinForms desktop application for student, teacher and subject records, calling s
 7 public repositories, most recently updated January 2027. Every project here is finished and documented rather than left at a first commit.
 
 [All repositories](https://github.com/Omarahmed722?tab=repositories)
+
+### GitHub stats
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Omarahmed722&bg_color=0B1020&title_color=3B82F6&text_color=F3F4F6&icon_color=3B82F6&border_color=1E3A8A" alt="Omar Ahmed on GitHub: contributions in the last year, public repositories, account age" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Omarahmed722&bg_color=0B1020&title_color=3B82F6&text_color=F3F4F6&icon_color=3B82F6&border_color=1E3A8A" alt="Top languages by repository: C#, CSS, HTML, C++" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omarahmed722&bg_color=0B1020&color=3B82F6&line=3B82F6&point=F3F4F6&area=true&hide_border=true&width=700&height=250" alt="Contribution activity over the last year" />
 
 ### Education and training
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
