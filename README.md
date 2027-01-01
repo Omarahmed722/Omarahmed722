@@ -133,9 +133,17 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### Education and training
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-**BSc Computer Science** — Shorouk Academy, Cairo, Egypt. In progress.
+**BSc in Computer Science**, El Shorouk Academy, Cairo, Egypt. August 2023 to July 2027 (expected).
 
-**Practising:** data structures and algorithms in C++ on LeetCode and Codeforces.
+**Digital Egypt Pioneers Initiative (DEPI)**, Ministry of Communications and Information Technology. Full Stack .NET Web Developer, July to December 2025, hybrid.
+
+### What I'm currently focusing on
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
+
+- Building ASP.NET Core MVC applications with the business logic in its own layer and EF Core over SQL Server, so the UI, the rules and the data access stay apart.
+- Writing code someone else can pick up: input validated where it arrives, failures that raise instead of passing silently, and a README that lets the project be run.
+- Sharpening data structures and algorithms through regular practice: 350+ problems solved on LeetCode and Codeforces, and ACPC participation.
+- Moving from three-tier applications toward Clean Architecture and design patterns as the projects grow.
 
 ### Contact
 <img src="assets/rule-cyan.png" width="48" height="3" alt="" />
