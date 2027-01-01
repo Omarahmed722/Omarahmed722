@@ -1,49 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 320" width="880" height="320" role="img" aria-label="Contribution activity">
-<title>Contribution activity</title><desc>117 contributions in the last 12 months, by month</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 792 313.2" width="792" height="313.2" role="img" aria-label="Contribution activity">
+<title>Contribution activity</title><desc>121 contributions in the last 12 months, by month</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#111827"/></linearGradient>
   <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
   <radialGradient id="glow" cx="0.1" cy="0" r="0.95"><stop offset="0" stop-color="#3B82F6" stop-opacity="0.20"/><stop offset="0.65" stop-color="#3B82F6" stop-opacity="0"/></radialGradient>
+  <clipPath id="barclip"><rect x="36" y="0" width="808" height="0" rx="0.0"/></clipPath>
 </defs>
-<rect x="0" y="0" width="880" height="320" rx="18" fill="url(#bg)"/>
-<rect x="0" y="0" width="880" height="320" rx="18" fill="url(#glow)"/>
-<rect x="0.5" y="0.5" width="879" height="319" rx="17.5" fill="none" stroke="#1E3A8A" stroke-opacity="0.55"/>
-<text x="36" y="60" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#6B7280" text-anchor="start" letter-spacing="2.6">CONTRIBUTIONS</text>
-<text x="36" y="98" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="400" fill="#9CA3AF" text-anchor="start">117 contributions in the last 12 months</text>
-<text x="844" y="60" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#6B7280" text-anchor="end" letter-spacing="2.0">FEB 2026 - JAN 2027</text>
-<rect x="47.7" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="69.66666666666666" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Feb</text>
-<rect x="115.0" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="137.0" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Mar</text>
-<rect x="182.3" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="204.33333333333331" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Apr</text>
-<rect x="249.7" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="271.6666666666667" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">May</text>
-<rect x="317.0" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="339.0" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Jun</text>
-<rect x="384.3" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<rect x="384.3" y="248.5" width="44" height="5.5" rx="7" fill="url(#bar)"/>
-<text x="406.3333333333333" y="235.5142857142857" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#93C5FD" text-anchor="middle">3</text>
-<text x="406.3333333333333" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9CA3AF" text-anchor="middle">Jul</text>
-<rect x="451.7" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="473.6666666666667" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Aug</text>
-<rect x="519.0" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<rect x="519.0" y="222.9" width="44" height="31.1" rx="7" fill="url(#bar)"/>
-<text x="541.0" y="209.9142857142857" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#93C5FD" text-anchor="middle">17</text>
-<text x="541.0" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9CA3AF" text-anchor="middle">Sep</text>
-<rect x="586.3" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<rect x="586.3" y="252.2" width="44" height="1.8" rx="7" fill="url(#bar)"/>
-<text x="608.3333333333333" y="239.17142857142858" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#93C5FD" text-anchor="middle">1</text>
-<text x="608.3333333333333" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9CA3AF" text-anchor="middle">Oct</text>
-<rect x="653.7" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<text x="675.6666666666666" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#6B7280" text-anchor="middle">Nov</text>
-<rect x="721.0" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<rect x="721.0" y="138.8" width="44" height="115.2" rx="7" fill="url(#bar)"/>
-<text x="742.9999999999999" y="125.80000000000001" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#93C5FD" text-anchor="middle">63</text>
-<text x="742.9999999999999" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9CA3AF" text-anchor="middle">Dec</text>
-<rect x="788.3" y="126" width="44" height="128" rx="7" fill="#151E33"/>
-<rect x="788.3" y="193.7" width="44" height="60.3" rx="7" fill="url(#bar)"/>
-<text x="810.3333333333333" y="180.65714285714284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="600" fill="#93C5FD" text-anchor="middle">33</text>
-<text x="810.3333333333333" y="284" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" fill="#9CA3AF" text-anchor="middle">Jan</text>
-<line x1="36" y1="254" x2="844" y2="254" stroke="#1E3A8A" stroke-width="1" stroke-opacity="0.8"/>
+<g transform="scale(0.9)">
+<rect x="0" y="0" width="880" height="348" rx="18" fill="url(#bg)"/>
+<rect x="0" y="0" width="880" height="348" rx="18" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="879" height="347" rx="17.5" fill="none" stroke="#1E3A8A" stroke-opacity="0.55"/>
+<text x="36" y="58" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#6B7280" text-anchor="start" letter-spacing="2.6">CONTRIBUTIONS</text>
+<text x="844" y="58" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#6B7280" text-anchor="end" letter-spacing="2.0">FEB 2026 - JAN 2027</text>
+<text x="36" y="102" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" fill="#9CA3AF" text-anchor="start">121 contributions in the last 12 months</text>
+<rect x="46.7" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="69.66666666666666" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Feb</text>
+<rect x="114.0" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="137.0" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Mar</text>
+<rect x="181.3" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="204.33333333333331" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Apr</text>
+<rect x="248.7" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="271.6666666666667" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">May</text>
+<rect x="316.0" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="339.0" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Jun</text>
+<rect x="383.3" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<rect x="383.3" y="273.8" width="46" height="6.2" rx="7" fill="url(#bar)"/>
+<text x="406.3333333333333" y="259.8285714285714" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#93C5FD" text-anchor="middle">3</text>
+<text x="406.3333333333333" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="middle">Jul</text>
+<rect x="450.7" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="473.6666666666667" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Aug</text>
+<rect x="518.0" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<rect x="518.0" y="245.0" width="46" height="35.0" rx="7" fill="url(#bar)"/>
+<text x="541.0" y="231.02857142857144" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#93C5FD" text-anchor="middle">17</text>
+<text x="541.0" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="middle">Sep</text>
+<rect x="585.3" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<rect x="585.3" y="277.9" width="46" height="2.1" rx="7" fill="url(#bar)"/>
+<text x="608.3333333333333" y="263.9428571428571" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#93C5FD" text-anchor="middle">1</text>
+<text x="608.3333333333333" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="middle">Oct</text>
+<rect x="652.7" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<text x="675.6666666666666" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#6B7280" text-anchor="middle">Nov</text>
+<rect x="720.0" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<rect x="720.0" y="150.4" width="46" height="129.6" rx="7" fill="url(#bar)"/>
+<text x="742.9999999999999" y="136.4" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#93C5FD" text-anchor="middle">63</text>
+<text x="742.9999999999999" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="middle">Dec</text>
+<rect x="787.3" y="136" width="46" height="144" rx="7" fill="#151E33"/>
+<rect x="787.3" y="203.9" width="46" height="76.1" rx="7" fill="url(#bar)"/>
+<text x="810.3333333333333" y="189.8857142857143" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#93C5FD" text-anchor="middle">37</text>
+<text x="810.3333333333333" y="316" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="400" fill="#9CA3AF" text-anchor="middle">Jan</text>
+<line x1="36" y1="280" x2="844" y2="280" stroke="#1E3A8A" stroke-width="1" stroke-opacity="0.8"/>
+</g>
 </svg>
