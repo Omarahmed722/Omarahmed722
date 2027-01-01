@@ -86,7 +86,7 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 ### Featured projects
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
-#### [LapShop E-Commerce](https://github.com/Omarahmed722/LapShop.ECommerce)
+### [LapShop E-Commerce](https://github.com/Omarahmed722/LapShop.ECommerce)
 
 Electronics storefront with a product catalogue, product pages with full hardware specs, a cookie-based cart and customer accounts, plus a role-protected admin area for items and categories and a JSON API documented with Swagger.
 
@@ -96,7 +96,7 @@ Electronics storefront with a product catalogue, product pages with full hardwar
 
 ---
 
-#### [Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
+### [Employee Management](https://github.com/Omarahmed722/CRUD-Operations-ASP.NET-MVC)
 
 Employee records with full CRUD, custom validation attributes, image upload and a Bootstrap admin dashboard, split into presentation, business and data layers.
 
@@ -106,7 +106,7 @@ Employee records with full CRUD, custom validation attributes, image upload and 
 
 ---
 
-#### [Student Records](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
+### [Student Records](https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project)
 
 WinForms desktop application for student, teacher and subject records, calling stored procedures over ADO.NET.
 
