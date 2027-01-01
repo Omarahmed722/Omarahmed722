@@ -110,20 +110,25 @@ I learn by taking a project to the end: a database schema that holds up, a servi
 <tr><td width="140"><p><img src="assets/rule-blue.png" width="4" height="16" /> <strong>Repository</strong></p></td><td><p><a href="https://github.com/Omarahmed722/Simple-Windows-Forms-CRUD-and-Search-project">View repository</a></p></td></tr>
 </table>
 
-### Engineering philosophy
-<img src="assets/rule-blue.png" width="48" height="3" alt="" />
-
-- **Keep the layers apart.** Presentation, business and data each have one job, so a change to the UI does not reach the database.
-- **Validate where the input arrives.** Custom validation attributes on the model, so a bad request is rejected before it touches the data layer.
-- **Keep configuration out of source.** Connection strings belong in `appsettings.json` and `App.config`, never hard-coded in a class.
-- **Leave a project runnable.** Every repository has the steps to run it, the schema it expects, and a licence that says what others may do with it.
-
 ### GitHub activity
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
 
 7 public repositories, most recently updated January 2027. Every project here is finished and documented rather than left at a first commit.
 
 [All repositories](https://github.com/Omarahmed722?tab=repositories)
+
+### GitHub stats
+<img src="assets/rule-blue.png" width="48" height="3" alt="" />
+
+<p>
+<img src="https://img.shields.io/badge/Public_repositories-7-1E3A8A?style=flat-square&labelColor=0B1020&logo=github&logoColor=F3F4F6" alt="7 public repositories" />
+<img src="https://img.shields.io/github/stars/Omarahmed722?style=flat-square&label=Stars&labelColor=0B1020&color=1E3A8A&logo=github&logoColor=F3F4F6" alt="Total stars on my repositories" />
+<img src="https://img.shields.io/badge/Commits-140-155E75?style=flat-square&labelColor=0B1020&logo=git&logoColor=F3F4F6" alt="140 commits" />
+</p>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Omarahmed722&bg_color=0B1020&title_color=3B82F6&text_color=F3F4F6&icon_color=3B82F6&border_color=1E3A8A" alt="Most used languages by repository: C#, CSS, HTML, C++" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Omarahmed722&bg_color=0B1020&color=3B82F6&line=3B82F6&point=F3F4F6&area=true&hide_border=true" alt="Contribution activity over the last 30 days" width="100%" />
 
 ### Education and training
 <img src="assets/rule-blue.png" width="48" height="3" alt="" />
